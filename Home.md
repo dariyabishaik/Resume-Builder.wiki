@@ -1,10 +1,10 @@
-                                             **RESUME BUILDER PROJECT**
+                                      **RESUME BUILDER PROJECT**
 
                                                    
-                                                   Team Members
-                                                        by
-                                                  Sk. Dariyabi
-                                                  T.N.V Swetha
+                                            Team Members
+                                                by
+                                           Sk. Dariyabi
+                                           T.N.V Swatha
 
 
 
@@ -31,49 +31,20 @@ ATOM(Text Editor):-
    Atom will launch once the installation completes.
    Atom will automatically update when a new version is available.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-Fig1.1: Install ATOM text editor Download it.
-
-
-
-
-
+Fig 1.1: Fig1.1: Install ATOM text editor Download it.
+          ![click me](https://drive.google.com/open?id=1Lwn-PtwxTc3iH1EqaXhv9SS7FBhbAA7Q)
+         
 2 Install packages:-
            Open up the Settings View using Ctrl+,  click on the "Install" tab and type your search query into the box under Install Packages.
 
-Fig2.1 After install ATOM-
+Fig2.1 After install ATOM- 
          All of the packages will come up with an "Install" button. Clicking that will download the package and install it. 
 
-
-
-
-
-
-
-
-
-
 Fig 2.1.2 installation of packages:
+     ![click me](https://drive.google.com/open?id=1t87pZITDDKBTyQamEIdN0aexUls0TlBj)
 
- 
-
-      
 Fig 2.1.3 Clicking on install will install the theme and make it available in the Theme dropdowns as we saw in changing the theme.
-
-
-
+![click me](https://drive.google.com/open?id=1GAj0x5JGjldPHsnHyfwe2aBCm6aUQI_E)
 
 GitHub:-
  GitHub is a web-based hosting service for version control using git.
@@ -87,17 +58,10 @@ In your computer's Downloads folder, double-click GitHub Desktop.
 In the pop-up window, click Install.
 After the program has been installed, click Run.
 Fig:1.1:Download Git for windows.
+![click me](https://drive.google.com/open?id=1Ki6E0fZexRKLvHDk4fc7E_iLKf7z5N3M)
 
-
-
-
-
-
-
-
-
-Fig:1.2: Install Git setup file
-
+Fig:1.2: Install Git setup file.
+![click me](https://drive.google.com/open?id=1D0wCxHhj7P7baIL7FnCC7Q6waK4OxlzY)
 
 2. Steps for Uploading Project into GitHub Repository:
 Open GitHub,create a new repository and copy url,create or open a project folder on desktop(open with Git Bash Here).
@@ -119,12 +83,10 @@ Open GitHub,create a new repository and copy url,create or open a project folder
   12.1:open github->settings->git pages->source->master branch->save->copy url->upload file.
 
 
-
-
-
-
 Open GitHub,create a new repository and copy url,create or open a project folder on desktop(open with Git Bash Here).
 Fig:2.1
+![click me](https://drive.google.com/open?id=1jMzChQwrSIc14bPD5Z9Acx018lgfzgen)
+
 
 Fig:2.2: Download https link and git clone
 
